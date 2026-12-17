@@ -69,6 +69,7 @@ I am continuously developing my practical experience with modern data platforms,
 - Dashboard Development
 
 **Spreadsheet Automation**
+- Power Automate
 - Microsoft Excel
 - VBA (macros, user forms, data validation and workflow automation)
 - SAP GUI, for SAP automation processes
