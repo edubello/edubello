@@ -40,18 +40,18 @@ I am continuously developing my practical experience with modern data platforms,
 - Medallion Architecture
 - Unity Catalog
 
+**Tools & Workflow**
+- Git & GitHub
+- Pandas
+- YAML
+- Jupyter Notebooks
+
 **Analytics Engineering**
 - SQL
 - Data Transformation
 - Dimensional Modeling
 - Business Logic
 - dbt — currently developing practical experience
-
-**Tools & Workflow**
-- Git & GitHub
-- Pandas
-- YAML
-- Jupyter Notebooks
 
 **Data Quality & Data Management**
 - Data Discovery
