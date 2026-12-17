@@ -47,6 +47,12 @@ I am continuously developing my practical experience with modern data platforms,
 - Business Logic
 - dbt — currently developing practical experience
 
+**Tools & Workflow**
+- Git & GitHub
+- Pandas
+- YAML
+- Jupyter Notebooks
+
 **Data Quality & Data Management**
 - Data Discovery
 - Data Validation
@@ -66,11 +72,6 @@ I am continuously developing my practical experience with modern data platforms,
 - Microsoft Excel
 - VBA (macros, user forms, data validation and workflow automation)
 
-**Tools & Workflow**
-- Git & GitHub
-- Pandas
-- YAML
-- Jupyter Notebooks
 
 ## Featured Projects
 
