@@ -55,6 +55,17 @@ I am continuously developing my practical experience with modern data platforms,
 - Data Governance
 - Technical Audit & Traceability
 
+**Business Intelligence & Reporting**
+- Power BI
+- Power Query (ETL)
+- DAX
+- Dimensional Modeling
+- Dashboard Development
+
+**Spreadsheet Automation**
+- Microsoft Excel
+- VBA (macros, user forms, data validation and workflow automation)
+
 **Tools & Workflow**
 - Git & GitHub
 - Pandas
