@@ -71,6 +71,7 @@ I am continuously developing my practical experience with modern data platforms,
 **Spreadsheet Automation**
 - Microsoft Excel
 - VBA (macros, user forms, data validation and workflow automation)
+- SAP GUI, for SAP Automation Processes
 
 
 ## Featured Projects
